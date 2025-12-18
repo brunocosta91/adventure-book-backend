@@ -1,0 +1,17 @@
+### Get all books
+GET http://localhost:8080/api/v1/books
+Accept: application/json
+
+### Search books by text and difficulty
+POST http://localhost:8080/api/v1/books/search
+Content-Type: application/json
+
+{
+  "text": "Pirate",
+  "difficulty": "MEDIUM"
+}
+
+### Get book by ID
+GET http://localhost:8080/api/v1/books/cb73865b-1b25-4c3d-a028-cf70033fd8c8
+Accept: application/json
+
